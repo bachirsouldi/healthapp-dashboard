@@ -1,0 +1,13 @@
+<!--
+  Android adaptive-icon background layer. Pair with icon-glyph-white.svg as
+  the foreground in flutter_launcher_icons (see /brand/README.md).
+-->
+<svg width="512" height="512" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rendyzBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#rendyzBg)" />
+</svg>

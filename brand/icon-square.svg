@@ -1,0 +1,25 @@
+<!--
+  Full-bleed variant of icon-mark.svg for platforms that apply their own
+  icon mask (iOS, legacy Android). No rounded corners or inset baked in —
+  icon-mark.svg's own rounding would otherwise leave a transparent margin
+  outside the badge, which iOS rejects (app icons must be fully opaque).
+-->
+<svg width="1024" height="1024" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rendyzSquare" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#rendyzSquare)" />
+  <rect x="27" y="10" width="10" height="7" rx="2.5" fill="#fff" fill-opacity="0.95" />
+  <rect x="15" y="15" width="34" height="35" rx="7" fill="#fff" />
+  <path
+    d="M20 33H24L27.5 25L32 41L36.5 24L40 33H44"
+    stroke="#2563EB"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="44" cy="33" r="3" fill="#2563EB" />
+</svg>
