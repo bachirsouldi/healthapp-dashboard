@@ -1,0 +1,24 @@
+<!--
+  Icon + wordmark, horizontal lockup. Uses the Inter font (loaded on the
+  marketing site via Google Fonts) — for use outside the browser
+  (design docs, app store listing, print), embed or outline the Inter font
+  first, since the <text> element depends on it being available at render time.
+-->
+<svg width="300" height="72" viewBox="0 0 300 72" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rendyzBadgeWm" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(4,4)">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#rendyzBadgeWm)" />
+    <rect x="27" y="10" width="10" height="7" rx="2.5" fill="#fff" fill-opacity="0.95" />
+    <rect x="15" y="15" width="34" height="35" rx="7" fill="#fff" />
+    <path d="M20 33H24L27.5 25L32 41L36.5 24L40 33H44" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="44" cy="33" r="3" fill="#2563EB" />
+  </g>
+  <text x="84" y="36" dominant-baseline="central" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-weight="800" font-size="40" letter-spacing="-1">
+    <tspan fill="#0F172A">Rend</tspan><tspan fill="#2563EB">yz</tspan>
+  </text>
+</svg>
